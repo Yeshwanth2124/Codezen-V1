@@ -264,8 +264,9 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-### Author
 
-Yeshwanth Goud
+## Author
 
-GitHub: Yeshwanth2124
+**Yeshwanth Goud**
+
+*Data Scientist | Full Stack & ML Enthusiast*
